@@ -1,5 +1,9 @@
 # Windows 11 Single-Folder SHA-256 Hash Checker (Portable)
 
+> **Prefer a 1-click `.zip` with verified SHA-256 checksums?**
+> Download the free portable launcher package (`$0+`) on [Gumroad](https://smitht365.gumroad.com/l/olkmxs?utm_source=github&utm_medium=readme&utm_campaign=sha256_checker) — includes `.bat` launcher, offline README, and SHA-256 verification.
+> Need recursive SHA-256 verification, source-vs-backup diffing, safe quarantine deduplication, or all 6 Pro Windows 11 toolkits? Use code **`GITHUB20`** at checkout for **20% off** the [Complete 6-in-1 PowerShell Suite](https://smitht365.gumroad.com/l/pkbvs?utm_source=github&utm_medium=readme&utm_campaign=sha256_checker) (`$49` -> `$39.20`).
+
 **Free, 100% offline, zero-install Windows 10/11 PowerShell utility** to generate an Excel-ready UTF-8 SHA-256 hash manifest (`folder_hashes.csv`) for any folder in one double-click - it only reads your files (the one CSV report is the only thing written) and no coding required.
 
 - **Verified Release ZIP (Gumroad `$0+`):** https://smitht365.gumroad.com/l/olkmxs
