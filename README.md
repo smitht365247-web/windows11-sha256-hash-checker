@@ -1,6 +1,6 @@
 # Windows 11 Single-Folder SHA-256 Hash Checker (Portable)
 
-**Free, 100% offline, zero-install Windows 10/11 PowerShell utility** to generate an Excel-ready UTF-8 SHA-256 hash manifest (`folder_hashes.csv`) for any folder in one double-click - read-only and no coding required.
+**Free, 100% offline, zero-install Windows 10/11 PowerShell utility** to generate an Excel-ready UTF-8 SHA-256 hash manifest (`folder_hashes.csv`) for any folder in one double-click - it only reads your files (the one CSV report is the only thing written) and no coding required.
 
 - **Verified Release ZIP (Gumroad `$0+`):** https://smitht365.gumroad.com/l/olkmxs
 - **GitHub Releases:** https://github.com/smitht365247-web/windows11-sha256-hash-checker/releases

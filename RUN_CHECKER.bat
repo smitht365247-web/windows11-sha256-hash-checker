@@ -1,13 +1,13 @@
 @echo off
 setlocal DisableDelayedExpansion
 cd /d "%~dp0"
-title Free Windows 11 Single-Folder SHA-256 Hash Checker (v1.3)
+title Free Windows 11 Single-Folder SHA-256 Hash Checker (v1.3 r3)
 
 :START
 cls
 echo ====================================================================
-echo   FREE WINDOWS 11 SINGLE-FOLDER SHA-256 HASH CHECKER (v1.3)
-echo   (Zero-Install ^| Read-Only ^| Top-Level Files Only)
+echo   FREE WINDOWS 11 SINGLE-FOLDER SHA-256 HASH CHECKER (v1.3 r3)
+echo   (Zero-Install ^| Only Reads Your Files ^| Top-Level Files Only)
 echo ====================================================================
 echo.
 set "target="

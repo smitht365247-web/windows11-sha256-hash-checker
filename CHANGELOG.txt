@@ -1,3 +1,13 @@
+v1.3 (r3) (2026-11-28) - hardening pass
+- Never overwrites an earlier folder_hashes.csv; a dated name is used.
+- Skips its own folder_hashes*.csv reports when hashing.
+- If the folder can't be written to, saves the report in
+  Documents\SHA256-Checker instead of failing.
+- File names starting with = + - @ are written so Excel can't run them
+  as formulas.
+- Banner and README say what is written (one CSV report) instead of
+  "read-only".
+
 v1.3 (2026-11-25)
 - CSV reports always include a header row, including empty folders
   (no more 0-byte headerless folder_hashes.csv).
